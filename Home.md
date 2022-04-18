@@ -1,4 +1,4 @@
-# PPME Den Haag Development Resources
+# PPME Den Haag Website Dev Resources
 
 This wiki pages are intended to help PPME Den Haag Website team to add, adjust remove PPME Den Haag website content.
 
