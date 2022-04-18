@@ -1,10 +1,11 @@
 # PPME Den Haag Development Resources
 
 This wiki pages are intended to help PPME Den Haag Website team to add, adjust remove PPME Den Haag website content.
-Planned contents:
 
 ## General Contents
-* Disable website page
+* Content and Layout
+* Multi lingual (i18n)
+* How to disable website page
 * Add new content
 
 ## Specific Areas
