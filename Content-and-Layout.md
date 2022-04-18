@@ -50,7 +50,25 @@ Please note that you should create the equivalent content in 3 language director
 If certain markdown files are not present in the language directory, then the language option menu will not display the translated page.
 
 
-## Data
+## data
+
+`data` directory also contain multilingual directories and stored data relevant to the website.
+Within each language subdirectory, you can find `homepage.yml`  that contain information such as Call to Action
+
+```yaml
+########################## Call to action ############################
+cta:
+  enable : true
+  subtitle : ""
+  ##title : "Join PPME Den Haag"
+  title : "⏰Prayer Schedule 2022 (Den Haag)"
+  button:
+    enable : true
+    #label : "Membership"
+    label : "Download Here"
+    #link : "about/about-1/"
+    link : "forms/schedule-sholat-den-haag-2022.pdf"
+```
 
 ## Internalization (i18n) or Multi Lingual
 
