@@ -70,6 +70,16 @@ cta:
     link : "forms/schedule-sholat-den-haag-2022.pdf"
 ```
 
-## Internalization (i18n) or Multi Lingual
+## i18n (Internationalization)
+
+This directory contains `en.yaml`, `id.yaml`, `nl.yaml` files that determines language translations for words used throughout the website. Example of Indonesian translation of `subject_feedback` [id.yaml](https://github.com/r0stiars0/ppmedenhaag-website/blob/main/i18n/id.yaml) is:
+```yaml
+- id: subject_feedback
+  translation: Masukan untuk PPME Den Haag
+```
 
 ## Layouts
+
+Layout directory contains the structure of how the pages will appear. The layout of event pages will be different than blog pages, etc.
+We would only need to modify files in this directory if we want to modify the appearance, layout or structure of the pages.
+More information of how to handle Hugo Layout and themes available in [Hugo Documentation](https://gohugo.io/templates/)
