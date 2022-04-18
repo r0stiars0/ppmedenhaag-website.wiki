@@ -52,8 +52,8 @@ If certain markdown files are not present in the language directory, then the la
 
 ## data
 
-`data` directory also contain multilingual directories and stored data relevant to the website.
-Within each language subdirectory, you can find `homepage.yml`  that contain information such as Call to Action
+`data` directory also contain multilingual directories and stored data relevant to the website. Content stored in `data` directory usually are short paragraph content, or specific values that could be shared across multiple pages or not big enough to be stored in dedicated pages.
+Within each language subdirectory, you can find `homepage.yml`  that contain information such as vision_mission or cta (Call to Action)
 
 ```yaml
 ########################## Call to action ############################
