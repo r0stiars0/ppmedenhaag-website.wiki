@@ -78,7 +78,7 @@ This directory contains `en.yaml`, `id.yaml`, `nl.yaml` files that determines la
   translation: Masukan untuk PPME Den Haag
 ```
 
-## Layouts
+## layouts
 
 Layout directory contains the structure of how the pages will appear. The layout of event pages will be different than blog pages, etc.
 We would only need to modify files in this directory if we want to modify the appearance, layout or structure of the pages.
