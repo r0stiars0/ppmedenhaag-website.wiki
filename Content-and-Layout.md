@@ -37,11 +37,18 @@ parent  = "Ibadah"
 url = "ibadah/ibadah-2"
 weight = 4
 ```
-## Content
+## content
 
-Within the ppmedenhaag-website, there is a directory called content. The `content` directory have 3 subdirectories that will store contents related to 3 different languages: `english`, `indonesia` and `nederland`.
+The `content` directory stored all the PPME Den Haag website pages (markdown documents) separated on the base languages: `english`, `indonesia` and `nederland`.
 
 ![image](https://user-images.githubusercontent.com/101281822/163825747-4be73de8-ac56-4dcd-8c8d-3b41dc386ca0.png)
+
+Under each language directory, there will be multiple subdirectories such as `dakwah`, `ibadah`, `event`, `blog` and few others.
+These are the **main content directories**. For example, whenever we want to add new events, we will then need to create markdown file(s) in the [nederland/event](https://github.com/r0stiars0/ppmedenhaag-website/tree/main/content/nederland/event) directory.
+
+Please note that you should create the equivalent content in 3 language directories so that the pages can be accessed in all 3 languages.
+If certain markdown files are not present in the language directory, then the language option menu will not display the translated page.
+
 
 ## Data
 
